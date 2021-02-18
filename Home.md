@@ -6,3 +6,5 @@ Table of contents:
 2. [General information on the grammar](https://github.com/PseuToPy/PseuToPy/wiki/2.-General-Information-on-Grammar)
 3. [Expressions](https://github.com/PseuToPy/PseuToPy/wiki/3.-Expressions)
 4. [Statements](https://github.com/PseuToPy/PseuToPy/wiki/4.-Statements)
+    1. [Simple statements](https://github.com/PseuToPy/PseuToPy/wiki/4.-Statements#simple-statements)
+    2. [Compound statements](https://github.com/PseuToPy/PseuToPy/wiki/4.-Statements#compound-statements)
